@@ -3,32 +3,6 @@
 **A rewilding sandbox powered by a terrain-to-habitat classifier.**
 Sculpt a procedurally generated valley, let a trained model predict what vegetation would grow on it, then release herds and predators and see whether your world can sustain them.
 
-> CSST 102 – Basic Machine Learning · Final project: a web-based predictive ML system
-
----
-
-## Status
-
-*Last updated 2026-11-18.*
-
-| Area | State |
-| --- | --- |
-| update this pls Repo and tooling | Built: `pnpm test`, `pnpm typecheck` and `pnpm web:build` pass |
-| Shared features contract (`@graze/features`) | Built: the only terrain-to-inputs code, used by training and the app |
-| Terrain and 3D world | Built: seeded terrain, water, brush, overlays, cell picking, herds, walk mode, day/night, forest patches |
-| Ambient backdrop | Built: a dimmed, live ground-level view of the world behind every page |
-| Data pipeline (download, verify, split) | Built: SHA-256-checked download, locked test set pinned by hash |
-| Model training and evaluation | Built: softmax regression selected by the LOAO rule. **Not frozen yet**; the locked test set is unread |
-| Site Probe (input, validation, prediction, sensitivity) | Built; uses the exported model |
-| Model Report page | Built; reads `model_card.json` only |
-| Herd simulation | Built: herbivores, predators, rewilding score, slowed to walking pace on the ground |
-| Save and share worlds | Built: offline share codes, plus the optional Worlds API (Hono + D1) |
-| App shell and Responsible Use page | Built (Responsible Use wording is a draft) |
-| Deployment | Not deployed yet |
-
-What is left before submission is listed in [`docs/finalization-notes.md`](docs/finalization-notes.md).
-Metrics below come from `model_card.json`; final test numbers are added only after the model is frozen.
-
 ---
 
 ## What it does
